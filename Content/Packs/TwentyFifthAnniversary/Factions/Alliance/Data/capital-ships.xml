@@ -71,6 +71,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Mon Calamari Shipyards
 History: This cruiser is a vessel that became increasingly significant in these times, particularly within the ranks of the Rebel Alliance. These cruisers are known for their unique design, a hallmark of Mon Calamari engineering. The MC40a played a critical role in the Rebel fleet due to its versatility as a warship. Equipped with formidable armaments and deflector shields, it was more than capable of engaging Imperial forces in various confrontations. The MC40a's blend of firepower and maneuverability made it a valuable asset in the Rebel Alliance's arsenal, particularly in the wake of the Death Star's destruction, contributing significantly to their strategic operations during the Galactic Civil War.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-5.447954e-07" Y="0" Z="0.4382241" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.1465722" Y="0" Z="0.008297962" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.1467153" Y="0" Z="0.008297962" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-5.447954e-07" Y="0" Z="-0.4907572" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0" Y="-0.0450765" Z="0.02489403" />
+      <Size X="1.220988" Y="0.630345" Z="3.000636" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -143,6 +163,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Rendili StarDrive
 History: These ships, distinguished by their robust structures and versatile capabilities, have been involved in various roles across the galaxy. They were primarily seen in service with the Galactic Empire, often deployed for military logistics and transport duties. Their design allows for modifications, making them a common choice for specialized missions. The destruction of the Death Star at the Battle of Yavin marked a period where the Empire relied heavily on such cruisers for rapid redeployment of resources, highlighting their strategic importance in the wake of significant losses.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="3.299862e-05" Y="0" Z="0.5337483" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.05402604" Y="0" Z="0.01295632" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.05396005" Y="0" Z="0.01295632" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="3.299862e-05" Y="0" Z="-0.5006935" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="9.899586e-05" Y="-0.004754998" Z="0.03886798" />
+      <Size X="0.571866" Y="0.75522" Z="3.156144" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -215,6 +255,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Gallofree Yards, Inc.
 History: This transport has a distinguished history, particularly for its role within the Rebel Alliance. Initially designed for commercial cargo transport, these ships were repurposed by the Rebellion due to their high cargo capacity and modifiability. They were crucial in evacuating Rebel bases, most notably during the evacuation of Hoth, where their effectiveness in rapid deployment and retreat was demonstrated. GR-75 transports were often seen in Rebel convoys, transporting troops, supplies, and equipment crucial for the survival and operations of the Alliance in their struggle against the Galactic Empire. Their utilitarian design and reliability made them a backbone in the logistics of the Rebel fleet.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="-0.0005051475" Y="0" Z="0.2381387" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.07537305" Y="0" Z="0.006132027" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.07638304" Y="0" Z="0.006132027" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="-0.0005051475" Y="0" Z="-0.2340933" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="-0.001515001" Y="0.0296265" Z="0.01839602" />
+      <Size X="0.514584" Y="0.315777" Z="1.502856" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -288,6 +348,10 @@ DMG: Front, Back, Sides (Range)
 
 Company: Corellian Engineering Corporation
 History: This freighter holds a significant place in the logistical and trade networks of the galaxy. Designed primarily for cargo transport, these freighters were a common sight in commercial space lanes, transporting goods across various sectors. Their robust design and large cargo holds made them popular among shipping companies and independent traders. While not heavily armed or particularly fast, the Action VI's reliability and ease of modification allowed it to maintain prominence in the galactic economy. In the wake of the Death Star's destruction, these freighters continued to play a vital role in both commercial and, occasionally, covert operations, supporting various factions during the Galactic Civil War.</EncyclopediaDescription>
+    <Bounds>
+      <Center X="0" Y="-0.034941" Z="0.002133027" />
+      <Size X="0.31209" Y="0.358296" Z="1.532742" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -360,6 +424,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Sienar Fleet Systems
 History: The Alliance Escort Carrier, was originally a Quasar Fire-class cruiser-carrier later repurposed by the Rebel Alliance. These vessels became crucial to the Alliance's fleet, primarily used for launching and supporting starfighter squadrons. Their adaptation from commercial cargo ships to military use was emblematic of the Rebellion's resourcefulness. These carriers played a significant role in the aftermath of the Death Star's destruction, enhancing the Rebel fleet's operational capabilities and providing vital starfighter support in numerous engagements against the Galactic Empire. The presence of these carriers allowed the Rebel Alliance to project power and maintain a mobile presence, crucial for their hit-and-run tactics against the more massive Imperial Navy.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="-0.003544432" Y="0" Z="0.3650332" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.3026775" Y="-0.008567" Z="-0.1558809" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.3032097" Y="0.005515" Z="-0.1558809" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="-0.003544432" Y="0" Z="-0.3334528" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="-0.01063348" Y="0.0155055" Z="0.07109249" />
+      <Size X="1.905147" Y="0.323595" Z="2.138625" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -432,6 +516,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Corellian Engineering Corporation
 History: These corvettes are celebrated for their speed and versatility, making them a staple in various fleets. Notably, the CR90 became synonymous with the Rebel Alliance, serving as a key asset in their fight against the Galactic Empire. The most famous of these, the Tantive IV, played a crucial role in the events leading to the Battle of Yavin, involving the theft of the Death Star plans. The CR90's durability and adaptability have made it a symbol of resistance and hope in the Galactic Civil War.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="-0.0003476878" Y="0" Z="0.3623795" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.04802368" Y="0" Z="0.04521001" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.04871973" Y="0" Z="0.04521001" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="-0.0003476878" Y="0" Z="-0.2719608" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="-0.001044005" Y="0.053001" Z="0.13563" />
+      <Size X="0.598188" Y="0.406704" Z="1.899228" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -504,6 +608,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Kuat Drive Yards
 History: Initially designed for the Imperial Navy, these frigates became a symbol of versatility and resilience. After the Battle of Yavin and the destruction of the Death Star, several Nebulon-B frigates were captured or defected to the Rebel Alliance, where they served as key assets. Their adaptability for roles ranging from escort missions to medical services made them invaluable. The Nebulon-B's distinctive elongated design and its presence in numerous critical engagements made it a noteworthy contributor to the Galactic Civil War's naval operations.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.0248036" Y="-0.029808" Z="0.3924454" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="0.02480471" Y="-0.029808" Z="0.3924501" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.06111616" Y="-0.032927" Z="-0.2503799" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.01845454" Y="-0.026393" Z="0.1882971" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.06111505" Y="-0.032927" Z="-0.2503799" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.01845147" Y="-0.026393" Z="0.1882971" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.0248036" Y="-0.029808" Z="-0.3311855" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="0.02480471" Y="-0.029808" Z="-0.3311855" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="1.497567e-06" Y="0.0900165" Z="0.1865925" />
+      <Size X="0.541173" Y="1.255293" Z="2.355585" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -577,6 +713,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Mon Calamari Shipyards
 History: Recently developed in  Mon Cala, a planet renowned for its shipbuilding expertise, these cruisers are fast becoming a backbone for the Rebel Alliance's fleet. Transitioning from peaceful star liners to formidable warships, they embody the Mon Calamari's steadfast commitment to resisting the Galactic Empire. Each MC80 is distinct, a testament to Mon Cala's approach to individualized design. Their participation in the Galactic Civil War, especially in recent key conflicts, marks them as potent symbols of hope and rebellion against the Empire's tyranny. Their unique design and capabilities have quickly made them a subject of both awe and inspiration in the fight for freedom across the galaxy.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.112416" Y="0" Z="0.776291" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.1128829" Y="0" Z="0.7762902" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.3636397" Y="0" Z="-0.1686335" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.1976122" Y="0" Z="0.3005775" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.3631727" Y="0" Z="-0.1686335" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.1971452" Y="0" Z="0.3005775" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.112416" Y="0" Z="-0.6513246" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.1128829" Y="0" Z="-0.6513246" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0.0007005036" Y="-0.026199" Z="0.197916" />
+      <Size X="2.457801" Y="0.611976" Z="5.11866" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -649,6 +817,26 @@ DMG: Front, Back, Sides (Range)
 
 Company: Corellian Engineering Corporation
 History: Designed for fast-paced combat, these frigates were integral to numerous engagements during the Galactic Civil War. Their role was particularly pronounced within the Rebel Alliance, where they were valued for their speed and firepower. Capable of engaging larger Imperial ships and providing crucial support in fleet battles, DP20s were often at the forefront of skirmishes. Their effectiveness in hit-and-run tactics and ability to punch above their weight class made them a preferred choice for missions requiring agility and combat prowess. In the aftermath of the Death Star's destruction, DP20 frigates continued to play a key role in the ongoing conflict against the Empire.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="2.63799e-07" Y="0" Z="0.2719281" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.07452215" Y="0" Z="0.004821624" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.07452162" Y="0" Z="0.004821624" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="2.63799e-07" Y="0" Z="-0.2622849" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0" Y="-0.003130507" Z="0.01446448" />
+      <Size X="0.669192" Y="0.373881" Z="1.599441" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -721,6 +909,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Rendili StarDrive
 History: This model, primarily noted for its experimental nature, was part of a series of frigates that featured cutting-edge technologies. The CC-7700's notable feature was its gravity well projectors, intended to prevent enemy ships from escaping into hyperspace, making it a strategic asset in controlling enemy movements during engagements. While not as heavily armed as some other combat vessels, the tactical advantage provided by its unique technology made it valuable in the Galactic Empire's fleet composition, especially in the period following the destruction of the Death Star, where controlling rebel movements became increasingly important.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.138984" Y="0" Z="0.6504405" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-laser-cannon-1">
+          <Position X="0.1390929" Y="0" Z="0.6504395" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.3432342" Y="0" Z="-0.06117498" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-laser-cannon-1">
+          <Position X="0.2797571" Y="0" Z="0.2822018" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.3431252" Y="0" Z="-0.06117498" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-laser-cannon-1">
+          <Position X="-0.2796482" Y="0" Z="0.2822018" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.138984" Y="0" Z="-0.4443565" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-laser-cannon-1">
+          <Position X="0.1390929" Y="0" Z="-0.4443565" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0.0001635253" Y="0.07541699" Z="0.3315405" />
+      <Size X="3.033561" Y="1.110756" Z="3.745929" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -793,6 +1013,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Galactic Republic
 History: This frigate, a Rendili StarDrive Dreadnaught-class heavy cruiser, was extensively modified by the Rebel Alliance. These modifications were primarily for combat effectiveness against the Galactic Empire, particularly after the destruction of the Death Star at the Battle of Yavin. The Assault Frigate Mark I played a crucial role in the Rebel fleet, serving as a backbone for their naval forces. Its firepower, speed, and shielding made it a formidable opponent against Imperial forces. The ship's presence in key battles and its adaptability to various combat roles underscored its importance in the Alliance's efforts to restore democracy to the galaxy.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.03821319" Y="0" Z="0.6394842" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.03366128" Y="0" Z="0.6394842" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.03458959" Y="0" Z="-0.2642084" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.06015646" Y="0" Z="0.1290704" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.03697746" Y="0" Z="-0.2642084" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.06470837" Y="0" Z="0.1290704" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.03821319" Y="0" Z="-0.2308115" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.03366128" Y="0" Z="-0.2632596" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="-0.006827988" Y="0.009444013" Z="-0.202707" />
+      <Size X="0.78408" Y="2.000424" Z="4.290318" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -865,6 +1117,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: SoroSuub Corporation
 History: This cruiser class became especially prominent within the ranks of the Rebel Alliance. Known for its combination of speed and firepower, the Liberator-class was adept at performing a variety of roles, from engaging in direct combat with Imperial forces to providing escort and support for other Alliance vessels. Its versatility made it a valuable asset in the Rebel fleet, especially in the strategic shifts following the destruction of the Death Star, where the Alliance increasingly relied on flexible and multi-role ships to challenge the Galactic Empire's dominance in space warfare.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.09567555" Y="0" Z="0.04694166" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.09567484" Y="0" Z="0.04694166" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.2375296" Y="0" Z="-0.1478023" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.1910415" Y="0" Z="0.04069607" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.2375295" Y="0" Z="-0.1478023" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.1910414" Y="0" Z="0.04069607" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.09567555" Y="0" Z="-0.3903862" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.09567484" Y="0" Z="-0.3903862" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0" Y="0.04992899" Z="-0.06640948" />
+      <Size X="2.08746" Y="0.727932" Z="2.741793" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -938,6 +1222,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Mon Calamari Shipyards
 History: This class of frigate was primarily utilized by the Rebel Alliance and is recognized for its role in various naval engagements against the Galactic Empire. The MC30c, with its advanced shielding and substantial firepower, especially in the form of torpedoes and missiles, was designed for hit-and-run tactics, making it highly effective against larger Imperial warships. The versatility and firepower of the MC30c made it a key component in the Rebel fleet, particularly in the wake of the Death Star's destruction, where rapid, agile, and hard-hitting vessels became increasingly crucial in the asymmetric warfare tactics employed by the Rebellion.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.008174936" Y="0" Z="0.2995213" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.02422892" Y="0" Z="0.2995129" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.06518195" Y="0" Z="-0.1960429" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.05352269" Y="0" Z="0.02829156" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.04911573" Y="0" Z="-0.1960429" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.03742834" Y="0" Z="0.02829156" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.008174936" Y="0" Z="-0.4925716" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.02422892" Y="0" Z="-0.4925716" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0.024081" Y="-0.0344595" Z="-0.2516265" />
+      <Size X="0.353496" Y="0.247947" Z="2.447283" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -1011,6 +1327,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Mon Calamari Shipyards
 History: This cruiser has a pivotal role in the Rebel Alliance's fleet. This class of star cruiser, with its distinctive organic design, was a symbol of Mon Calamari craftsmanship and engineering. The MC80, particularly the flagship "Home One," commanded by Admiral Ackbar, became a beacon of hope and resilience for the Rebellion. Its advanced shielding and diverse armament made it a formidable opponent against the Imperial fleet. The Home One type played a central role in major battles, including the decisive Battle of Endor, contributing significantly to the downfall of the Galactic Empire and the restoration of peace in the galaxy.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.06884791" Y="0" Z="0.9598541" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.06779189" Y="0" Z="0.9598541" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.1021716" Y="0" Z="-0.2681035" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.1715287" Y="0" Z="0.2612935" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.103962" Y="0" Z="-0.2681035" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.1733199" Y="0" Z="0.2612935" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.06884791" Y="0" Z="-0.5261951" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.06779189" Y="0" Z="-0.5205883" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="-0.001584001" Y="0" Z="-0.01021501" />
+      <Size X="1.490616" Y="0.780888" Z="5.77524" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>
@@ -1084,6 +1432,38 @@ DMG: Front, Back, Sides (Range)
 
 Company: Mon Calamari Shipyards
 History: The Viscount represents a significant development in starship design. This class was conceived as a direct response to the growing threat of the Galactic Empire, especially its Star Destroyers. The Viscount-class was designed to be a formidable opponent in large-scale space battles, equipped with heavy armaments and strong shields, making it capable of engaging the Empire's most powerful warships. Its development symbolized the increasing scale and intensity of the Galactic Civil War, as the Rebel Alliance and other factions sought more powerful ships to challenge Imperial supremacy in the galaxy. The Viscount-class played a crucial role in shifting the balance of power in space combat during this tumultuous period.</EncyclopediaDescription>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1">
+          <Position X="-0.2910041" Y="0" Z="3.24951" />
+        </Hardpoint>
+        <Hardpoint ComponentID="bow-ion-cannon-1">
+          <Position X="0.3101331" Y="0" Z="3.24951" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-turbolaser-1">
+          <Position X="0.5275893" Y="0" Z="-0.9242077" />
+        </Hardpoint>
+        <Hardpoint ComponentID="starboard-ion-cannon-1">
+          <Position X="0.5276603" Y="0" Z="1.035283" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-turbolaser-1">
+          <Position X="-0.5084603" Y="0" Z="-0.9242077" />
+        </Hardpoint>
+        <Hardpoint ComponentID="port-ion-cannon-1">
+          <Position X="-0.5085333" Y="0" Z="1.035283" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-turbolaser-1">
+          <Position X="-0.2910041" Y="0" Z="-1.026814" />
+        </Hardpoint>
+        <Hardpoint ComponentID="aft-ion-cannon-1">
+          <Position X="0.3101331" Y="0" Z="-1.026814" />
+        </Hardpoint>
+      </Hardpoints>
+    </Components>
+    <Bounds>
+      <Center X="0.02869213" Y="-0.1523986" Z="0.1666081" />
+      <Size X="6.557868" Y="3.918921" Z="21.37626" />
+    </Bounds>
     <UprisingDefense Remove="true" />
   </CapitalShip>
 </CapitalShips>
