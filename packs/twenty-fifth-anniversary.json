@@ -5,7 +5,7 @@
   "directory": "TwentyFifthAnniversary",
   "minimumSupportedVersion": "1.0.3",
   "depends": {
-    "rebellion2": ">=0.1.7",
-    "classic-galactic-civil-war": "1.0.0"
+    "rebellion2": "0.4.0",
+    "classic-galactic-civil-war": "1.1.0"
   }
 }
