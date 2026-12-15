@@ -137,22 +137,14 @@ DMG: Front, Back, Sides (Range)
 
 Company: Kuat Drive Yards
 History: This class of cruiser was recognized for its distinctive design, featuring a slender frame and elongated bridge. Employed extensively by the Galactic Empire, these cruisers served various roles, including patrol, escort, and support missions. Their versatility made them a common sight in the Empire's efforts to maintain control across the galaxy. In the aftermath of the Death Star's destruction, the Arquitens-class light cruisers continued to be a crucial component of the Imperial Navy, particularly in smaller-scale operations where their agility and moderate firepower were most effective. Their presence in numerous conflicts underscored their reliability and adaptability in a wide range of tactical scenarios.</EncyclopediaDescription>
-    <PrimaryWeapons>
-      <Entry>
-        <Key>
-          <PrimaryWeaponType>Turbolaser</PrimaryWeaponType>
-        </Key>
-        <Value>
-          <ArrayOfInt>
-            <int>0</int>
-            <int>0</int>
-            <int>0</int>
-            <int>0</int>
-            <int>0</int>
-          </ArrayOfInt>
-        </Value>
-      </Entry>
-    </PrimaryWeapons>
+    <Components>
+      <Hardpoints>
+        <Hardpoint ComponentID="bow-turbolaser-1" Remove="true" />
+        <Hardpoint ComponentID="starboard-turbolaser-1" Remove="true" />
+        <Hardpoint ComponentID="port-turbolaser-1" Remove="true" />
+        <Hardpoint ComponentID="aft-turbolaser-1" Remove="true" />
+      </Hardpoints>
+    </Components>
     <UprisingDefense Remove="true" />
   </CapitalShip>
   <CapitalShip>

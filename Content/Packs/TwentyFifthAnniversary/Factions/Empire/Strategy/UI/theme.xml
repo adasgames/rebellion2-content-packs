@@ -822,9 +822,9 @@
             <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-conflict-row-icon</NormalImagePath>
           </MessageWindowIconTheme>
           <MessageWindowIconTheme>
-            <MessageType>Chat</MessageType>
-            <ImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-row-icon</ImagePath>
-            <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-row-icon</NormalImagePath>
+            <MessageType>Story</MessageType>
+            <ImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-story-row-icon</ImagePath>
+            <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-story-row-icon</NormalImagePath>
           </MessageWindowIconTheme>
           <MessageWindowIconTheme>
             <MessageType>Advice</MessageType>

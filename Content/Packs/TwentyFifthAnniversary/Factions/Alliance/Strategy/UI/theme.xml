@@ -720,10 +720,10 @@
           </SourceLayout>
         </StrategyHudMessageNotificationTheme>
         <StrategyHudMessageNotificationTheme>
-          <MessageType>Chat</MessageType>
-          <Tab>Chat</Tab>
-          <DefaultImagePath>Pack/Shared/Strategy/UI/Hud/hud-notification-chat-default</DefaultImagePath>
-          <HighlightedImagePath>Pack/Shared/Strategy/UI/Hud/hud-notification-chat-highlighted</HighlightedImagePath>
+          <MessageType>Story</MessageType>
+          <Tab>Story</Tab>
+          <DefaultImagePath>Pack/Shared/Strategy/UI/Hud/hud-notification-story-default</DefaultImagePath>
+          <HighlightedImagePath>Pack/Shared/Strategy/UI/Hud/hud-notification-story-highlighted</HighlightedImagePath>
           <SourceLayout>
             <X>3</X>
             <Y>284</Y>
@@ -1450,11 +1450,6 @@
           <DownImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-location-button-pressed</DownImagePath>
           <DisabledImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-location-button-disabled</DisabledImagePath>
         </SignalTargetButton>
-        <ChatCommandButton>
-          <UpImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-command-button-up</UpImagePath>
-          <DownImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-command-button-pressed</DownImagePath>
-          <DisabledImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-command-button-disabled</DisabledImagePath>
-        </ChatCommandButton>
         <Icons>
           <MessageWindowIconTheme>
             <MessageType>PopularSupport</MessageType>
@@ -1492,9 +1487,9 @@
             <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-conflict-row-icon</NormalImagePath>
           </MessageWindowIconTheme>
           <MessageWindowIconTheme>
-            <MessageType>Chat</MessageType>
-            <ImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-row-icon</ImagePath>
-            <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-chat-row-icon</NormalImagePath>
+            <MessageType>Story</MessageType>
+            <ImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-story-row-icon</ImagePath>
+            <NormalImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-story-row-icon</NormalImagePath>
           </MessageWindowIconTheme>
           <MessageWindowIconTheme>
             <MessageType>Advice</MessageType>
