@@ -49,7 +49,7 @@ versions are permanent, so any later file change requires a new version number i
 
 ## Anniversary setting inheritance
 
-Anniversary 1.0.9 requires Rebellion 2 0.4.0 and its matching media release, which includes
+The current Anniversary release requires Rebellion 2 0.4.0 and its matching media release, which includes
 Classic Galactic Civil War 1.1.0.
 
 The data and theme documents marked

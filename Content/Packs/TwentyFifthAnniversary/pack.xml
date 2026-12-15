@@ -5,7 +5,7 @@
   <InheritedPacks>
     <Pack ID="classic-galactic-civil-war" Version="1.1.0" />
   </InheritedPacks>
-  <Version>1.0.9</Version>
+  <Version>1.0.10</Version>
   <DisplayName>25th Anniversary (by Metasharp)</DisplayName>
   <DefaultScenarioID>standard</DefaultScenarioID>
   <MainMenuMusicPath>Pack/Shared/Strategy/Audio/Music/battle-of-endor-1-medley</MainMenuMusicPath>
