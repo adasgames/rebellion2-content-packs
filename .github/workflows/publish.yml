@@ -137,7 +137,6 @@ jobs:
         env:
           TCLI_AUTH_TOKEN: ${{ secrets.THUNDERSTORE_TOKEN }}
           CONFIG: ${{ needs.package.outputs.config }}
-          VERSION: ${{ needs.package.outputs.version }}
           ARCHIVE: ${{ needs.package.outputs.archive }}
         run: |
           set -euo pipefail
@@ -146,4 +145,4 @@ jobs:
             exit 1
           fi
           dotnet tool restore
-          dotnet tool run tcli publish --config-path "$CONFIG" --package-version "$VERSION" --file "$ARCHIVE"
+          dotnet tool run tcli publish --config-path "$CONFIG" --file "$ARCHIVE"
