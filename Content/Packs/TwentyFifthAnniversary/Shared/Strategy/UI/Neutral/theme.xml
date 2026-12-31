@@ -873,7 +873,6 @@
         </Icons>
         <SelectionImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-selection</SelectionImagePath>
         <OverlayFrameImagePath>Pack/Shared/Strategy/UI/Windows/Encyclopedia/encyclopedia-window-overlay-frame</OverlayFrameImagePath>
-        <ButtonStripImagePath>Pack/Shared/Strategy/UI/Windows/Messages/messages-window-button-strip</ButtonStripImagePath>
       </Messages>
       <Finder>
         <FleetButton>
